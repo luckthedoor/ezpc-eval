@@ -1,0 +1,919 @@
+{
+ "note": "검토본. 초안 규칙을 CUB attributes.txt와 대조해 수정했고, 문구별 결과를 열기 전에 확정함. changes에 초안 대비 수정 9건을 적음.",
+ "changes": [
+  {
+   "column": 3518,
+   "phrase": "built out into the water",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'built out into the water'는 물·구조물 배경이 실제 보일 수 있음. CUB에 배경 표시 없음"
+  },
+  {
+   "column": 884,
+   "phrase": "a father duck",
+   "before": [
+    "KIND",
+    "a226|c('Mallard')|c('Gadwall')|c('Merganser')",
+    "a226"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'a father duck'의 '수컷·부모'는 CUB 표시로 확인 불가. 엄격 기준 a226은 문구 요소를 다 확인하지 못함"
+  },
+  {
+   "column": 4326,
+   "phrase": "pads",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'pads'는 뜻이 모호함(연잎/발바닥/패드). 사물로 단정 불가"
+  },
+  {
+   "column": 2880,
+   "phrase": "a thin, black bill",
+   "before": [
+    "PART",
+    "a290",
+    "a290&a4"
+   ],
+   "after": [
+    "PART",
+    "a290",
+    "a290&~(a8|a3|a5|a6)"
+   ],
+   "reason": "'thin'을 needle(a4, 사실상 벌새)로만 한정하면 엄격 기준이 과도하게 좁음. 두꺼운 부리 형태(cone·hooked·hooked_seabird·spatulate) 제외로 바꿈"
+  },
+  {
+   "column": 2185,
+   "phrase": "a rose bush",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'a rose bush'는 새 사진 배경(관목)에 실제로 있을 수 있음. 항상 거짓 가정 부적절"
+  },
+  {
+   "column": 3614,
+   "phrase": "common",
+   "before": [
+    "NV",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'common'은 시각 개념이 아니라 의미 불명 단어. NV보다 U가 정확(계산 영향 없음)"
+  },
+  {
+   "column": 3722,
+   "phrase": "extends over water",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'extends over water'도 같은 이유로 배경 판정 불가"
+  },
+  {
+   "column": 1165,
+   "phrase": "a heart-shaped center",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'heart-shaped center'는 무늬 묘사일 수 있어 사물로 단정 불가"
+  },
+  {
+   "column": 3390,
+   "phrase": "barrow",
+   "before": [
+    "OBJ",
+    "F",
+    "F"
+   ],
+   "after": [
+    "U",
+    "F",
+    "F"
+   ],
+   "reason": "'barrow'는 모호함(손수레/Barrow's Goldeneye). 사물로 단정 불가"
+  }
+ ],
+ "rules": [
+  [
+   2524,
+   "a small, thrush-like bird",
+   "WHOLE",
+   "a219|a222",
+   "(a219|a222)&(c('Thrasher')|c('Mockingbird')|c('Catbird')|c('Waterthrush')|c('Ovenbird')|c('Pipit'))"
+  ],
+  [
+   3149,
+   "a whitish throat",
+   "PART",
+   "a133|a135|a126",
+   "a133"
+  ],
+  [
+   507,
+   "a checkered or solid red sauce",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2112,
+   "a red crest on the head",
+   "PART",
+   "a307|a166|a196",
+   "a307&a97"
+  ],
+  [
+   2515,
+   "a small, sparrow-like bird",
+   "WHOLE",
+   "a219|a222",
+   "(a219|a222)&(c('Sparrow')|c('Junco')|c('Towhee')|c('Finch')|c('Bunting'))"
+  ],
+  [
+   3227,
+   "a yellow throat and breast",
+   "PART",
+   "a127|a112",
+   "a127&a112"
+  ],
+  [
+   2516,
+   "a small, sparrow-like body",
+   "WHOLE",
+   "a219|a222",
+   "(a219|a222)&(c('Sparrow')|c('Junco')|c('Towhee')|c('Finch')|c('Bunting'))"
+  ],
+  [
+   2490,
+   "a small, greenish-gray bird",
+   "WHOLE",
+   "a219|a222|a257|a256|a254",
+   "(a219|a222)&(a257|a256|a254)"
+  ],
+  [
+   2226,
+   "a rusty-red throat and breast",
+   "PART",
+   "a125|a134|a131|a110|a119|a116",
+   "(a125|a134)&(a110|a119)"
+  ],
+  [
+   2454,
+   "a small songbird",
+   "WHOLE",
+   "a219|a222",
+   "(a219|a222)&a236"
+  ],
+  [
+   2470,
+   "a small, brown bird",
+   "WHOLE",
+   "a219|a222|a250",
+   "(a219|a222)&a250"
+  ],
+  [
+   2257,
+   "a scooter",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3575,
+   "chili peppers",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   4557,
+   "shaggy appearance",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1101,
+   "a grouse",
+   "KIND",
+   "a234|a224",
+   "F"
+  ],
+  [
+   234,
+   "a black crest on the head",
+   "PART",
+   "a305|a164|a194",
+   "a305&a97"
+  ],
+  [
+   4289,
+   "orange throat",
+   "PART",
+   "a131|a125",
+   "a131"
+  ],
+  [
+   1105,
+   "a gull",
+   "KIND",
+   "a228|c('Gull')|c('Kittiwake')|c('Tern')|c('Jaeger')|c('Fulmar')",
+   "c('Gull')|c('Kittiwake')"
+  ],
+  [
+   2273,
+   "a seabird",
+   "KIND",
+   "a228|a223|c('Albatross')|c('Auklet')|c('Cormorant')|c('Frigatebird')|c('Fulmar')|c('Guillemot')|c('Gull')|c('Jaeger')|c('Kittiwake')|c('Pelican')|c('Puffin')|c('Tern')",
+   "c('Albatross')|c('Auklet')|c('Cormorant')|c('Frigatebird')|c('Fulmar')|c('Guillemot')|c('Gull')|c('Jaeger')|c('Kittiwake')|c('Pelican')|c('Puffin')|c('Tern')"
+  ],
+  [
+   1377,
+   "a large, fluffy white dog",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2521,
+   "a small, stocky shorebird",
+   "KIND",
+   "a233|a225|a223",
+   "a233&(a219|a222)"
+  ],
+  [
+   2778,
+   "a swan",
+   "KIND",
+   "a226",
+   "F"
+  ],
+  [
+   3864,
+   "gulls",
+   "KIND",
+   "a228|c('Gull')|c('Kittiwake')|c('Tern')|c('Jaeger')|c('Fulmar')",
+   "c('Gull')|c('Kittiwake')"
+  ],
+  [
+   1801,
+   "a pack of African wild dogs",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   5001,
+   "white throat and belly",
+   "PART",
+   "a133|a210",
+   "a133&a210"
+  ],
+  [
+   2237,
+   "a sandpiper",
+   "KIND",
+   "a233",
+   "F"
+  ],
+  [
+   847,
+   "a duck-like appearance",
+   "KIND",
+   "a226|c('Mallard')|c('Gadwall')|c('Merganser')|c('Grebe')|c('Loon')",
+   "a226"
+  ],
+  [
+   3518,
+   "built out into the water",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   717,
+   "a cygnet",
+   "KIND",
+   "a226",
+   "F"
+  ],
+  [
+   848,
+   "a duck-like bird",
+   "KIND",
+   "a226|c('Mallard')|c('Gadwall')|c('Merganser')|c('Grebe')|c('Loon')",
+   "a226"
+  ],
+  [
+   2448,
+   "a small knot at the top",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   2526,
+   "a small, white dog",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   1802,
+   "a pack of dholes",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3143,
+   "a white throat and belly",
+   "PART",
+   "a133|a210",
+   "a133&a210"
+  ],
+  [
+   3215,
+   "a yellow bill with a red spot",
+   "PART",
+   "a285",
+   "a285&(c('California Gull')|c('Herring Gull')|c('Western Gull')|c('Glaucous winged Gull')|c('Slaty backed Gull'))"
+  ],
+  [
+   2467,
+   "a small, blue bird",
+   "WHOLE",
+   "a219|a222|a249",
+   "(a219|a222)&a249"
+  ],
+  [
+   2525,
+   "a small, white bird",
+   "WHOLE",
+   "a219|a222|a261",
+   "(a219|a222)&a261"
+  ],
+  [
+   1731,
+   "a mottled brown plumage",
+   "WHOLE",
+   "a250",
+   "a250&(a238|a246|a56)"
+  ],
+  [
+   3697,
+   "egret",
+   "KIND",
+   "a225",
+   "F"
+  ],
+  [
+   2847,
+   "a team of huskies",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   1335,
+   "a large blue-grey bird",
+   "WHOLE",
+   "a218|a220|a249|a254",
+   "(a218|a220)&(a249|a254)"
+  ],
+  [
+   3893,
+   "heron",
+   "KIND",
+   "a225",
+   "F"
+  ],
+  [
+   346,
+   "a brindled or solid color",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1660,
+   "a medium-sized duck",
+   "KIND",
+   "a226|c('Mallard')|c('Gadwall')|c('Merganser')",
+   "a226&a221"
+  ],
+  [
+   849,
+   "a duckling",
+   "KIND",
+   "a226",
+   "F"
+  ],
+  [
+   2021,
+   "a prairie dog",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   4536,
+   "seagulls",
+   "KIND",
+   "a228|c('Gull')|c('Kittiwake')|c('Tern')|c('Jaeger')|c('Fulmar')",
+   "c('Gull')|c('Kittiwake')"
+  ],
+  [
+   1628,
+   "a mane of black hair",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   3097,
+   "a whiptail lizard",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   884,
+   "a father duck",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1424,
+   "a large, white bird",
+   "WHOLE",
+   "a218|a220|a261",
+   "(a218|a220)&a261"
+  ],
+  [
+   1600,
+   "a loud, cuckoo-like call",
+   "NV",
+   "F",
+   "F"
+  ],
+  [
+   2464,
+   "a small, black bird",
+   "WHOLE",
+   "a219|a222|a260",
+   "(a219|a222)&a260"
+  ],
+  [
+   2121,
+   "a red throat",
+   "PART",
+   "a134|a125|a131",
+   "a134"
+  ],
+  [
+   1992,
+   "a poodle",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3144,
+   "a white throat and breast",
+   "PART",
+   "a133|a118",
+   "a133&a118"
+  ],
+  [
+   2119,
+   "a red spot on the beak",
+   "PART",
+   "a292|c('California Gull')|c('Herring Gull')|c('Western Gull')|c('Glaucous winged Gull')|c('Slaty backed Gull')",
+   "c('California Gull')|c('Herring Gull')|c('Western Gull')|c('Glaucous winged Gull')|c('Slaty backed Gull')"
+  ],
+  [
+   3117,
+   "a white eye-ring",
+   "PART",
+   "a101",
+   "a101"
+  ],
+  [
+   284,
+   "a blue head",
+   "PART",
+   "a294|a153|a183",
+   "a294"
+  ],
+  [
+   3015,
+   "a vibrant blue color",
+   "WHOLE",
+   "a249|a10|a25|a40",
+   "a249"
+  ],
+  [
+   4326,
+   "pads",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   3554,
+   "caribou",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3377,
+   "bacon or pancetta",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2880,
+   "a thin, black bill",
+   "PART",
+   "a290",
+   "a290&~(a8|a3|a5|a6)"
+  ],
+  [
+   2185,
+   "a rose bush",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1875,
+   "a penguin chick",
+   "KIND",
+   "a223",
+   "F"
+  ],
+  [
+   2644,
+   "a spotted coat",
+   "WHOLE",
+   "a56|a238|a246|a310|a242",
+   "a56|a238|a246"
+  ],
+  [
+   3396,
+   "beak is curved and pointed",
+   "PART",
+   "a1|a3|a5",
+   "a1"
+  ],
+  [
+   4274,
+   "onion",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3247,
+   "able to float on water",
+   "NV",
+   "F",
+   "F"
+  ],
+  [
+   1596,
+   "a loud crow",
+   "KIND",
+   "a260|c('Crow')|c('Raven')",
+   "c('Crow')|c('Raven')"
+  ],
+  [
+   1420,
+   "a large, underwater structure",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   1838,
+   "a parachute pack",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   4676,
+   "stork chicks",
+   "KIND",
+   "a225",
+   "F"
+  ],
+  [
+   2114,
+   "a red head",
+   "PART",
+   "a307|a166|a196",
+   "a307"
+  ],
+  [
+   4312,
+   "other whales",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2838,
+   "a tawny or golden brown coat",
+   "WHOLE",
+   "a250|a263|a253",
+   "a250|a263"
+  ],
+  [
+   1355,
+   "a large, black and white bird",
+   "WHOLE",
+   "a218|a220|a260|a261",
+   "(a218|a220)&a260&a261"
+  ],
+  [
+   2212,
+   "a rufous back and wings",
+   "PART",
+   "a63|a14",
+   "a63&a14"
+  ],
+  [
+   4959,
+   "water vehicle",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2266,
+   "a screen that opens and closes",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   1182,
+   "a herd of Alpine ibex",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2785,
+   "a swift, acrobatic flight",
+   "NV",
+   "F",
+   "F"
+  ],
+  [
+   4501,
+   "rufous (red-brown) color",
+   "WHOLE",
+   "a253|a14|a29|a44|a63|a110|a125|a157|a186|a202|a298",
+   "a253"
+  ],
+  [
+   3470,
+   "blue wings with white bars",
+   "PART",
+   "a10",
+   "a10&a22"
+  ],
+  [
+   4027,
+   "lemur",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3614,
+   "common",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   2917,
+   "a toad",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   50,
+   "a Doberman",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   5032,
+   "wolves",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   3722,
+   "extends over water",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1552,
+   "a long, orange-red beak",
+   "PART",
+   "a289|a292",
+   "(a289|a292)&a151"
+  ],
+  [
+   131,
+   "a balloon animal",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   283,
+   "a blue body",
+   "WHOLE",
+   "a249|a25|a40|a59|a198",
+   "a249"
+  ],
+  [
+   4151,
+   "may be submerged at high tide",
+   "NV",
+   "F",
+   "F"
+  ],
+  [
+   846,
+   "a duck house",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   2548,
+   "a snow",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   4778,
+   "toads",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   4705,
+   "swimming underwater",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   1929,
+   "a piglet",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   251,
+   "a black ruff around the neck",
+   "PART",
+   "a194|a132",
+   "a194&a132"
+  ],
+  [
+   1165,
+   "a heart-shaped center",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   105,
+   "a baby stork",
+   "KIND",
+   "a225",
+   "F"
+  ],
+  [
+   3390,
+   "barrow",
+   "U",
+   "F",
+   "F"
+  ],
+  [
+   258,
+   "a black throat and upper chest",
+   "PART",
+   "a132|a117",
+   "a132&a117"
+  ],
+  [
+   4310,
+   "other sharks",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   844,
+   "a duck blind",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   1837,
+   "a parachute deployment system",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   4017,
+   "layers of fruit",
+   "OBJ",
+   "F",
+   "F"
+  ],
+  [
+   257,
+   "a black throat",
+   "PART",
+   "a132",
+   "a132"
+  ],
+  [
+   2430,
+   "a sloth",
+   "OBJ",
+   "F",
+   "F"
+  ]
+ ]
+}

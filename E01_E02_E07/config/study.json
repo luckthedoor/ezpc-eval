@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "prepared_date": "2026-10-28",
+  "experiments": [
+    "E01",
+    "E02",
+    "E07"
+  ],
+  "certainty_min": 3,
+  "minimum_per_label_per_species": 5,
+  "sensitivity_minima": [
+    1,
+    10
+  ],
+  "input_size": 224,
+  "crop_margin_pixels": 2.0,
+  "coordinate_policy": "raw CUB continuous point coordinates scaled by resize then translated by center crop; 2 pixel interior margin",
+  "top_k": 10,
+  "seed": 20261028,
+  "bootstrap_repeats": 1000,
+  "mapping_human_review": "not yet independently double reviewed; automatic exact-phrase candidates",
+  "probe": {
+    "C_candidates": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "default_C": 1.0,
+    "validation_species_fraction": 0.2,
+    "max_iter": 3000,
+    "class_weight": null
+  },
+  "stress_pairs": [
+    {
+      "target_attribute_id": 148,
+      "target_region": "eye",
+      "color": "red",
+      "other_attribute_id": 119,
+      "other_attribute": "has_breast_color::red",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 70,
+      "target_region": "back",
+      "color": "black",
+      "other_attribute_id": 117,
+      "other_attribute": "has_breast_color::black",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 290,
+      "target_region": "bill",
+      "color": "black",
+      "other_attribute_id": 21,
+      "other_attribute": "has_wing_color::black",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 117,
+      "target_region": "breast",
+      "color": "black",
+      "other_attribute_id": 305,
+      "other_attribute": "has_crown_color::black",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 132,
+      "target_region": "throat",
+      "color": "black",
+      "other_attribute_id": 21,
+      "other_attribute": "has_wing_color::black",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 111,
+      "target_region": "breast",
+      "color": "grey",
+      "other_attribute_id": 299,
+      "other_attribute": "has_crown_color::grey",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 299,
+      "target_region": "crown",
+      "color": "grey",
+      "other_attribute_id": 111,
+      "other_attribute": "has_breast_color::grey",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 64,
+      "target_region": "back",
+      "color": "grey",
+      "other_attribute_id": 111,
+      "other_attribute": "has_breast_color::grey",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 288,
+      "target_region": "bill",
+      "color": "pink",
+      "other_attribute_id": 19,
+      "other_attribute": "has_wing_color::pink",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 211,
+      "target_region": "belly",
+      "color": "red",
+      "other_attribute_id": 307,
+      "other_attribute": "has_crown_color::red",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 119,
+      "target_region": "breast",
+      "color": "red",
+      "other_attribute_id": 307,
+      "other_attribute": "has_crown_color::red",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 134,
+      "target_region": "throat",
+      "color": "red",
+      "other_attribute_id": 23,
+      "other_attribute": "has_wing_color::red",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 210,
+      "target_region": "belly",
+      "color": "white",
+      "other_attribute_id": 306,
+      "other_attribute": "has_crown_color::white",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 291,
+      "target_region": "bill",
+      "color": "white",
+      "other_attribute_id": 22,
+      "other_attribute": "has_wing_color::white",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 118,
+      "target_region": "breast",
+      "color": "white",
+      "other_attribute_id": 306,
+      "other_attribute": "has_crown_color::white",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 133,
+      "target_region": "throat",
+      "color": "white",
+      "other_attribute_id": 22,
+      "other_attribute": "has_wing_color::white",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 285,
+      "target_region": "bill",
+      "color": "yellow",
+      "other_attribute_id": 16,
+      "other_attribute": "has_wing_color::yellow",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 300,
+      "target_region": "crown",
+      "color": "yellow",
+      "other_attribute_id": 112,
+      "other_attribute": "has_breast_color::yellow",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 141,
+      "target_region": "eye",
+      "color": "yellow",
+      "other_attribute_id": 112,
+      "other_attribute": "has_breast_color::yellow",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 146,
+      "target_region": "eye",
+      "color": "black",
+      "other_attribute_id": 117,
+      "other_attribute": "has_breast_color::black",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 136,
+      "target_region": "eye",
+      "color": "blue",
+      "other_attribute_id": 106,
+      "other_attribute": "has_breast_color::blue",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 10,
+      "target_region": "wing",
+      "color": "blue",
+      "other_attribute_id": 294,
+      "other_attribute": "has_crown_color::blue",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 15,
+      "target_region": "wing",
+      "color": "grey",
+      "other_attribute_id": 299,
+      "other_attribute": "has_crown_color::grey",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 18,
+      "target_region": "wing",
+      "color": "green",
+      "other_attribute_id": 302,
+      "other_attribute": "has_crown_color::green",
+      "other_part_ids": [
+        5
+      ]
+    },
+    {
+      "target_attribute_id": 145,
+      "target_region": "eye",
+      "color": "orange",
+      "other_attribute_id": 116,
+      "other_attribute": "has_breast_color::orange",
+      "other_part_ids": [
+        4
+      ]
+    },
+    {
+      "target_attribute_id": 131,
+      "target_region": "throat",
+      "color": "orange",
+      "other_attribute_id": 20,
+      "other_attribute": "has_wing_color::orange",
+      "other_part_ids": [
+        9,
+        13
+      ]
+    },
+    {
+      "target_attribute_id": 16,
+      "target_region": "wing",
+      "color": "yellow",
+      "other_attribute_id": 300,
+      "other_attribute": "has_crown_color::yellow",
+      "other_part_ids": [
+        5
+      ]
+    }
+  ],
+  "selection_policy": "All exact part-color phrases with an identifiable CUB part; no model performance used to select concepts or other-part pairs.",
+  "minimum_species_for_main_summary": 5,
+  "species_support_policy": "Report all defined estimates; mark fewer than 5 species as limited case analysis. Five species is a practical reporting cutoff, not a power calculation.",
+  "stress_control_definition": "target attribute absent and named other-part attribute absent; not global color absence",
+  "stress_direct_metric": "within-species AUROC: hard negatives labelled 1, named-part controls 0; averaged across eligible species; A, Phi and linear reference",
+  "stress_interpretation": "Associations only. A null result does not establish no confusion, especially when controls have third-part color annotations or unknown labels. No global-color or causal claim."
+}

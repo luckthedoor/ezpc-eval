@@ -1,0 +1,77 @@
+{
+ "status": "FIXED_BEFORE_FULL_RUN",
+ "written": "2026-11-11, before any full-run result (only the 70-image design pilot and the 8-image fixture had been seen)",
+ "primary": {
+  "occlusion": "meanfill",
+  "statistic": "selectivity_present_minus_absent (e05_analyze.py와 같은 식, 문구별 표준편차 단위)",
+  "levels": [
+   "across_species",
+   "within_species"
+  ]
+ },
+ "bootstrap": {
+  "repeats": 2000,
+  "seed": 20261111,
+  "interval": "95% percentile (2.5%, 97.5% quantile)",
+  "unit": "species",
+  "across_species": "종 군집 단위 복원추출, 사진은 종에 묶어 함께 뽑음",
+  "within_species": "종 가중치 복원추출(사용된 종 집합에서)",
+  "paired": "한 반복 안에서 분류기·A·Phi·판별력을 같은 재표집으로 계산하고 비율을 반복별로 구함",
+  "ratio_replicates_with_probe_nonpositive": "비율 계산에서 제외하고 그 수를 보고(게이트를 통과하면 2.5% 미만이어야 함)"
+ },
+ "within_species": {
+  "min_per_side": 5,
+  "min_species": 5
+ },
+ "decision": {
+  "order": [
+   "1. 분류기 선택성 구간 하한 <= 0 → UNDECIDABLE_GATE_FAILED (그 수준에서 A·Phi 판정 없음)",
+   "2. A 선택성 구간 하한 > 0 → A_RESPONDS",
+   "3. A 선택성 구간 상한 < 0 → A_OPPOSITE_DIRECTION",
+   "4. A/분류기 비율 구간 상한 < equivalence_ratio_upper[수준] → A_NO_RESPONSE_EQUIVALENT",
+   "5. 그 밖 → INCONCLUSIVE"
+  ],
+  "equivalence_ratio_upper": {
+   "across_species": 0.055,
+   "within_species": 0.195
+  },
+  "equivalence_margin_basis": "실행 전 같은 단위로 다시 잰 원본 사진 판별력 비율(A/분류기): 종 구분 없음 0.110, 같은 종 안 0.389 (평가 5,794장 중 E01 적격 사진, 같은 표준화·같은 집계; E05 결과는 보지 않음). 설계서의 0.27–0.30(1.52/0.41, 0.47/0.14)은 다른 단위였으므로 쓰지 않음. A가 판별력에 비례해서만 약하다면 가림 반응 비율도 이 값 근처로 기대되므로, 그 절반을 동등 기준으로 함: 0.055, 0.195. '반응 없음' 판정은 종 구분 없음 수준(0.055)에서만 내림.",
+  "claim_mapping": {
+   "A_RESPONDS@within_species": "검사한 속성에서 A 개념 점수가 이름의 부위·속성에 의존함(크기는 분류기 대비 비율로 보고)",
+   "A_RESPONDS@across_species_only": "종 수준 단서를 포함한 관대한 조건에서만 반응. 사진 단위 의존의 근거로는 약함",
+   "A_NO_RESPONSE_EQUIVALENT@across_species": "A에 유리한 관대한 조건에서도 A의 가림 반응(표준화 효과)이 분류기의 5.5% 미만, 즉 판별력 비례 기대의 절반 미만",
+   "A_OPPOSITE_DIRECTION": "가렸을 때 오히려 양성 사진의 점수가 덜 떨어짐(반대 방향). 원인 주장 없음",
+   "INCONCLUSIVE": "0과 구분되지 않으나 동등 기준도 충족하지 못함 → 근거 부족으로만 보고",
+   "UNDECIDABLE_GATE_FAILED": "이 방법으로는 판단할 수 없음"
+  }
+ },
+ "secondary_reported_not_decisive": [
+  "ratio_normalized_by_discrimination = (A/분류기 선택성 비율) / (A/분류기 판별력 비율). 1이면 판별력에 비례한 반응",
+  "Phi/분류기 비율",
+  "blur(σ=8) 결과",
+  "70장 시험 사진 제외 결과(--exclude-ids)",
+  "seen/unseen 분리는 unseen 정의 문제(E08의 964장 주장, 미확인) 때문에 보고만 함"
+ ],
+ "not_changed_after_results": "이 파일을 고정한 뒤 임계값·순서를 바꾸지 않음. 바꾸면 사후 분석으로 따로 표시함.",
+ "fixed": "2026-11-11. 단위 일치와 구간 정의를 명시한 뒤 이 파일을 고정했고, 그 뒤 전체 실행을 시작함. 결과를 본 뒤 바꾸지 않음.",
+ "units": {
+  "score_per_method": "A: c_x=vA를 사진마다 5,077개 평균으로 중심화한 개념 점수 / Phi: 같은 방식 / probe: 선형 분류기 decision function(logit)",
+  "standardization": "각 방법·문구별로 평가 5,794장 원본 점수의 표준편차로 나눔(e05_analyze.py의 sd). 선택성·판별력 모두 같은 표준화 단위이므로 A/분류기 비율은 '표준화 효과의 비율'임. 서로 다른 원척도(개념 점수 대 logit)를 직접 나누지 않음.",
+  "not_used": "log-prob 변화 단위는 쓰지 않음(분류기는 속성 확률, A는 종 분류용 개념 점수라 공통 확률 척도가 없음)"
+ },
+ "pre_run_unit_check": {
+  "script": "(이 파일 작성 시 인라인 계산, 저장 특징·image_results만 사용)",
+  "across_species": {
+   "A": 0.3854,
+   "Phi": 0.8066,
+   "probe": 3.4913,
+   "ratio_A_probe": 0.1104
+  },
+  "within_species": {
+   "A": 0.1853,
+   "Phi": 0.1989,
+   "probe": 0.4758,
+   "ratio_A_probe": 0.3894
+  }
+ }
+}

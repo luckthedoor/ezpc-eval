@@ -1,0 +1,13 @@
+{
+  "python": null,
+  "cub_root": null,
+  "assets_dir": null,
+  "cache_dir": null,
+  "output_dir": null,
+  "device": "cuda",
+  "batch_size": 64,
+  "workers": 4,
+  "threads": 4,
+  "allow_download": false,
+  "note": "tools/prepare_runtime.py writes config/runtime.json with absolute paths; this file only shows its format."
+}

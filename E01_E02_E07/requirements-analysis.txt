@@ -1,0 +1,2 @@
+# tools/recompute_results.py only; no GPU or PyTorch is required.
+numpy>=1.26,<3

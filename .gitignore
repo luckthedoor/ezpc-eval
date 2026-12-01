@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+# run-specific files and outputs
+E01_E02_E07/config/runtime.json
+E01_E02_E07/config/runtime.env
+E01_E02_E07/outputs/
+outputs/
+results/

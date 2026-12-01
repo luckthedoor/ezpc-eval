@@ -1,0 +1,38 @@
+﻿column,concept,attribute_id,attribute,region,color,part_ids,scope,mapping_status
+7,A red eye,148,has_eye_color::red,eye,red,7|11,primary,automatic_exact_phrase_with_declared_aliases
+213,a black back,70,has_back_color::black,back,black,1,primary,automatic_exact_phrase_with_declared_aliases
+219,a black beak,290,has_bill_color::black,bill,black,2,primary,automatic_exact_phrase_with_declared_aliases
+225,a black breast,117,has_breast_color::black,breast,black,4,primary,automatic_exact_phrase_with_declared_aliases
+257,a black throat,132,has_throat_color::black,throat,black,15,primary,automatic_exact_phrase_with_declared_aliases
+1069,a gray breast,111,has_breast_color::grey,breast,grey,4,primary,automatic_exact_phrase_with_declared_aliases
+1070,a gray crown,299,has_crown_color::grey,crown,grey,5,primary,automatic_exact_phrase_with_declared_aliases
+1088,a grey back,64,has_back_color::grey,back,grey,1,primary,automatic_exact_phrase_with_declared_aliases
+1936,a pink bill,288,has_bill_color::pink,bill,pink,2,primary,automatic_exact_phrase_with_declared_aliases
+2106,a red belly,211,has_belly_color::red,belly,red,3,primary,automatic_exact_phrase_with_declared_aliases
+2107,a red breast,119,has_breast_color::red,breast,red,4,primary,automatic_exact_phrase_with_declared_aliases
+2121,a red throat,134,has_throat_color::red,throat,red,15,primary,automatic_exact_phrase_with_declared_aliases
+3102,a white belly,210,has_belly_color::white,belly,white,3,primary,automatic_exact_phrase_with_declared_aliases
+3103,a white bill,291,has_bill_color::white,bill,white,2,primary,automatic_exact_phrase_with_declared_aliases
+3106,a white breast,118,has_breast_color::white,breast,white,4,primary,automatic_exact_phrase_with_declared_aliases
+3108,a white chest,118,has_breast_color::white,breast,white,4,primary,automatic_exact_phrase_with_declared_aliases
+3142,a white throat,133,has_throat_color::white,throat,white,15,primary,automatic_exact_phrase_with_declared_aliases
+3214,a yellow beak,285,has_bill_color::yellow,bill,yellow,2,primary,automatic_exact_phrase_with_declared_aliases
+3220,a yellow crown,300,has_crown_color::yellow,crown,yellow,5,primary,automatic_exact_phrase_with_declared_aliases
+3221,a yellow eye,141,has_eye_color::yellow,eye,yellow,7|11,primary,automatic_exact_phrase_with_declared_aliases
+3425,black back,70,has_back_color::black,back,black,1,primary,automatic_exact_phrase_with_declared_aliases
+3428,black eyes,146,has_eye_color::black,eye,black,7|11,primary,automatic_exact_phrase_with_declared_aliases
+3466,blue eyes,136,has_eye_color::blue,eye,blue,7|11,primary,automatic_exact_phrase_with_declared_aliases
+3468,blue upperparts,25,has_upperparts_color::blue,upperparts,blue,,excluded_nonlocal,automatic_exact_phrase_with_declared_aliases
+3469,blue wings,10,has_wing_color::blue,wing,blue,9|13,primary,automatic_exact_phrase_with_declared_aliases
+3512,brown upperparts,26,has_upperparts_color::brown,upperparts,brown,,excluded_nonlocal,automatic_exact_phrase_with_declared_aliases
+3838,gray upperparts,30,has_upperparts_color::grey,upperparts,grey,,excluded_nonlocal,automatic_exact_phrase_with_declared_aliases
+3839,gray wings,15,has_wing_color::grey,wing,grey,9|13,primary,automatic_exact_phrase_with_declared_aliases
+3850,green wings,18,has_wing_color::green,wing,green,9|13,primary,automatic_exact_phrase_with_declared_aliases
+4259,olive upperparts,32,has_upperparts_color::olive,upperparts,olive,,excluded_nonlocal,automatic_exact_phrase_with_declared_aliases
+4284,orange eyes,145,has_eye_color::orange,eye,orange,7|11,primary,automatic_exact_phrase_with_declared_aliases
+4289,orange throat,131,has_throat_color::orange,throat,orange,15,primary,automatic_exact_phrase_with_declared_aliases
+4455,red eyes,148,has_eye_color::red,eye,red,7|11,primary,automatic_exact_phrase_with_declared_aliases
+5002,white underparts,52,has_underparts_color::white,underparts,white,,excluded_nonlocal,automatic_exact_phrase_with_declared_aliases
+5059,yellow bill,285,has_bill_color::yellow,bill,yellow,2,primary,automatic_exact_phrase_with_declared_aliases
+5061,yellow eyes,141,has_eye_color::yellow,eye,yellow,7|11,primary,automatic_exact_phrase_with_declared_aliases
+5069,yellow wings,16,has_wing_color::yellow,wing,yellow,9|13,primary,automatic_exact_phrase_with_declared_aliases

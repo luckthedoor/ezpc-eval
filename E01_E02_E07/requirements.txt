@@ -1,0 +1,8 @@
+# Install PyTorch and torchvision for your CUDA driver first
+# (reference run: torch 2.7.1+cu126, torchvision 0.22.1+cu126).
+# Run pip from this folder so that the vendored CLIP path below resolves.
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+Pillow>=10,<13
+./third_party/CLIP

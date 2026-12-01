@@ -1,0 +1,65 @@
+{
+  "code_revision": "f4fb36694aa159f08258e872b458de7ffba9e7b8",
+  "clip_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "tensors": [
+    {
+      "key": "phi_rows",
+      "filename": "RN50_concept_matrix.pt",
+      "url": "https://huggingface.co/datasets/oonat/ezpc-embeddings/resolve/fe6152c12f8afae56775d59f12b980ef7ab99d80/CUB-200-2011/embeddings/RN50_concept_matrix.pt",
+      "sha256": "55dedd882b04450243319ad84dc6a8e9be3c991bb9570f9bcd631b8683d5e345",
+      "bytes": 20796607
+    },
+    {
+      "key": "class_text",
+      "filename": "RN50_classname_embs.pt",
+      "url": "https://huggingface.co/datasets/oonat/ezpc-embeddings/resolve/fe6152c12f8afae56775d59f12b980ef7ab99d80/CUB-200-2011/embeddings/RN50_classname_embs.pt",
+      "sha256": "7ee003b84516eb5395ed6bde77cb7be0c3f014ecd1a5ee7c6cd9d71655a06c82",
+      "bytes": 820415
+    },
+    {
+      "key": "A",
+      "filename": "best_A.pth",
+      "url": "https://huggingface.co/oonat/ezpc-checkpoints/resolve/898661b8f1f9a36ef47555df10d5eabc8fd3cdf7/checkpoints/CUB-200-2011_backbone_RN50_weight_5.0_epoch_10000_lr_0.01_bs_1000000/best_A.pth",
+      "sha256": "b90ee284a62ea8c6185973e5aea9cf662aa29be6c9bba56901c73e14a3f462c6",
+      "bytes": 20796503
+    },
+    {
+      "key": "split",
+      "filename": "class_split.pt",
+      "url": "https://huggingface.co/datasets/oonat/ezpc-embeddings/resolve/fe6152c12f8afae56775d59f12b980ef7ab99d80/CUB-200-2011/embeddings/splits/class_split.pt",
+      "sha256": "e89c37c6c22febea98b6fc54a51d12fccdc3604c3f3e3c64582393a1e8e9a051",
+      "bytes": 1328
+    }
+  ],
+  "annotation_sha256": {
+    "images": "e1cfc5ed1f4bd1b838040784b6f75c44f7a25d9b31707a3adab49ec694618c1f",
+    "split": "8bbbfcc09b4d3c9c6e3e40c9874bd863eb6658f4f456e472df1b33d3403d2600",
+    "classes": "e9df8c96d897994a245746fe2c98914b9b31f5342bddc6e8b06bdfbf45e49b02",
+    "attributes": "d5b158c197a8548071114150b2384c55cbd8881b32e57816c6ccc1437e946a1a",
+    "labels": "5ebb9782d589f41a9c046bc7c5b1365e01839308e7cf88cbe83c0fb6d5362d98",
+    "parts": "5be41e1e1e9165ff19632da203e30384fe8a359347c545ffc12ab99155b0415f"
+  },
+  "attribute_names_url": "https://huggingface.co/datasets/pawlo2013/CUB/resolve/8a8486039c718e33d87b96ed42c0f457e6a7d939/attributes.txt",
+  "dataset": {
+    "url": "https://data.caltech.edu/records/65de6-vp158/files/CUB_200_2011.tgz?download=1",
+    "md5": "97eceeb196236b17998738112f37df78",
+    "extracted_directory": "CUB_200_2011"
+  },
+  "configuration_sha256": {
+    "vocabulary.txt": "ac17a849810347e4070b05e10ddc178939400bbfa3af22a09035533d1f8c2372",
+    "classes.txt": "e870bed39bdbc872ba4bd6bdc4e632868e5962e45600604c81c0eb9ca3f5e965",
+    "concepts.csv": "25707aae2a8c224521231ff1fcc14892ca2e6b7c432370f1473a0000529376ac"
+  },
+  "local_metadata_source": "Pinned public mirror; metadata equivalence to official archive must pass the recorded digest checks.",
+  "clip_module_sha256": {
+    "clip.py": "9540f200fbf8145479fa655382a56dab048d238cc698b9cbd8df3b6d86d3f1b6",
+    "model.py": "9902cbe5ee90a1da2aa3e6f043e8a23dc1f8831193b963785c9af03d5c7bef2c",
+    "simple_tokenizer.py": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+  },
+  "clip_weight": {
+    "filename": "clip/RN50.pt",
+    "url": "https://openaipublic.azureedge.net/clip/models/afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762/RN50.pt",
+    "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762"
+  },
+  "clip_source_hash_policy": "UTF-8 source bytes with CRLF normalized to LF"
+}
